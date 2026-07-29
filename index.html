@@ -12,6 +12,12 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Evita cache -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://superacertos.club https://app.superacertos.club https://api.whatsapp.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; frame-src https://app.superacertos.club; connect-src 'self' https://api.whatsapp.com https://www.googletagmanager.com;">
     <title>Super Acertos - Cadastros novos ganham 30% de bônus</title>
     <meta name="description" content="Super Acertos - Ganhe 30% de bônus em novos cadastros! Aposte em bancas como PT Rio, Look GO e mais.">
@@ -41,7 +47,7 @@
     }
     </script>
     <link rel="icon" href="icon.webp" type="image/webp">
-  
+ 
     <style>
         *, *::before, *::after {
             box-sizing: border-box;
@@ -339,17 +345,18 @@
     <header>
         <span style="font-weight: bold; color: #f59e0b;">SUPER ACERTOS</span>
     </header>
-
     <div id="main-content">
         <div id="jogar">
-            <iframe id="embeddedIframe" allow="clipboard-read; clipboard-write"
-                    src="https://app.superacertos.club/pr/N0FedbPs"
-                    width="100%" height="600" loading="lazy"
-                    sandbox="allow-scripts allow-same-origin allow-clipboard-read allow-clipboard-write">
+            <!-- Sandbox corrigido + cache busting -->
+            <iframe id="embeddedIframe" 
+                    allow="clipboard-read; clipboard-write"
+                    width="100%" 
+                    height="600" 
+                    loading="lazy"
+                    sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-clipboard-read allow-clipboard-write">
                 <p>Seu navegador não suporta iframes. Acesse diretamente: <a href="https://app.superacertos.club/pr/N0FedbPs" rel="noopener noreferrer">Super Acertos</a></p>
             </iframe>
         </div>
-
         <div id="palpites-container">
             <div id="palpites" class="visible">
                 <div class="section">
@@ -372,7 +379,6 @@
                         <button onclick="window.open('https://chat.whatsapp.com/JfOVc7zS3aKLRIaZXF9gEX?s=sh&p=a&mlu=4', '_blank')" class="brown">Palpites WhatsApp</button>
                     </div>
                 </div>
-
                 <div id="resultadoPalpiteBlock" class="hidden">
                     <div class="palpite-result">
                         <h3 id="tituloResultadoBanca" style="color:#f59e0b; font-weight: bold;"></h3>
@@ -389,19 +395,18 @@
                         <h3 style="color: #10b981;">Puxadas do Dia (Bicho Forte)</h3>
                         <p id="resPuxadaTexto">-</p>
                     </div>
-                    
+                   
                     <button class="whatsapp-suporte" onclick="window.open('https://api.whatsapp.com/send?phone=5583993370071', '_blank')">
                         💬 Falar com Suporte no WhatsApp
                     </button>
                 </div>
             </div>
         </div>
-
         <div id="sobre">
             <div class="sobre-content">
                 <h2>Sobre a Super Acertos</h2>
                 <p>A Super Acertos é a sua plataforma definitiva de apostas online. Jogue com segurança e aproveite as melhores vantagens do mercado!</p>
-                
+               
                 <div class="bonus-section" style="margin-top: 15px; border-left: 4px solid #f59e0b;">
                     <h3 style="color: #f59e0b;">🎁 Bônus Incríveis</h3>
                     <p><strong>Nosso aplicativo oferece bônus imperdíveis:</strong></p>
@@ -411,7 +416,6 @@
                         <li><strong>15% de bônus</strong> em dias normais no primeiro depósito.</li>
                     </ul>
                 </div>
-
                 <div class="cotacao-section" style="margin-top: 15px;">
                     <h3 style="color: #10b981; border-bottom: 2px solid #ecfdf5; padding-bottom: 4px;">📊 Tabela de Cotações</h3>
                     <table>
@@ -439,7 +443,6 @@
                         </tbody>
                     </table>
                 </div>
-
                 <p style="margin-top: 20px;"><strong>Suporte ao Cliente:</strong> Para dúvidas, contate nosso suporte no WhatsApp: <a href="https://api.whatsapp.com/send?phone=5583993370071" target="_blank">+55 (83) 99337-0071</a></p>
                 <button class="whatsapp-suporte" onclick="window.open('https://api.whatsapp.com/send?phone=5583993370071', '_blank')">
                     💬 Iniciar Conversa no WhatsApp
@@ -447,14 +450,18 @@
             </div>
         </div>
     </div>
-
     <footer>
         <button id="btn-jogar" class="active-tab" onclick="mudarAba('jogar')">Jogar</button>
         <button id="btn-palpites" onclick="mudarAba('palpites')">Palpites</button>
         <button id="btn-sobre" onclick="mudarAba('sobre')">Sobre</button>
     </footer>
-
     <script>
+        // Cache busting no iframe (não armazena cache)
+        document.addEventListener('DOMContentLoaded', function() {
+            const iframe = document.getElementById('embeddedIframe');
+            iframe.src = 'https://app.superacertos.club/pr/N0FedbPs?t=' + Date.now();
+        });
+
         // Mapeamento de Grupos do Jogo do Bicho e suas Puxadas
         const bichosInfo = [
             { grupo: "01", nome: "Avestruz", dezenas: ["01","02","03","04"], puxa: "Águia, Burro, Jacaré" },
@@ -483,17 +490,15 @@
             { grupo: "24", nome: "Veado", dezenas: ["93","94","95","96"], puxa: "Burro, Cobra, Cobra" },
             { grupo: "25", nome: "Vaca", dezenas: ["97","98","99","00"], puxa: "Cabra, Carneiro, Touro" }
         ];
-
         // Controle das abas do site
         function mudarAba(aba) {
             document.getElementById('jogar').style.display = 'none';
             document.getElementById('palpites-container').style.display = 'none';
             document.getElementById('sobre').style.display = 'none';
-            
+           
             document.getElementById('btn-jogar').classList.remove('active-tab');
             document.getElementById('btn-palpites').classList.remove('active-tab');
             document.getElementById('btn-sobre').classList.remove('active-tab');
-
             if (aba === 'jogar') {
                 document.getElementById('jogar').style.display = 'block';
                 document.getElementById('btn-jogar').classList.add('active-tab');
@@ -507,42 +512,35 @@
                 document.getElementById('btn-sobre').classList.add('active-tab');
             }
         }
-
         // Funções para Geração de Palpites Dinâmicos (Múltiplos itens)
         function sortearBichoEDezena() {
             const bicho = bichosInfo[Math.floor(Math.random() * bichosInfo.length)];
             const dezena = bicho.dezenas[Math.floor(Math.random() * bicho.dezenas.length)];
             return { bicho, dezena };
         }
-
         function gerarDadosPalpite() {
             let milhares = [];
             let centenas = [];
             let dezenas = [];
-
             // Gerar 5 milhares completas
             for (let i = 0; i < 5; i++) {
                 const { dezena } = sortearBichoEDezena();
                 const prefixo = Math.floor(10 + Math.random() * 90).toString(); // 2 dígitos aleatórios
                 milhares.push(prefixo + dezena);
             }
-
             // Gerar 5 centenas completas
             for (let i = 0; i < 5; i++) {
                 const { dezena } = sortearBichoEDezena();
                 const prefixo = Math.floor(Math.random() * 10).toString(); // 1 dígito aleatório
                 centenas.push(prefixo + dezena);
             }
-
             // Gerar 2 dezenas completas
             for (let i = 0; i < 2; i++) {
                 const { dezena } = sortearBichoEDezena();
                 dezenas.push(dezena);
             }
-
             // Define o Grupo Principal do Dia baseado no primeiro palpite
             const bichoBase = bichosInfo[Math.floor(Math.random() * bichosInfo.length)];
-
             return {
                 milhar: milhares.join(' - '),
                 centena: centenas.join(' - '),
@@ -551,17 +549,14 @@
                 puxada: `${bichoBase.nome} puxa -> ${bichoBase.puxa}`
             };
         }
-
         function obterDataAtualFormatada() {
             const data = new Date();
             return `${data.getFullYear()}-${data.getMonth() + 1}-${data.getDate()}`;
         }
-
         const bancaSelect = document.getElementById('bancaSelect');
         const btnGerar = document.getElementById('gerarPalpites');
         const bancaError = document.getElementById('bancaError');
         const blocoResultado = document.getElementById('resultadoPalpiteBlock');
-
         bancaSelect.addEventListener('change', function() {
             if (this.value !== "") {
                 btnGerar.removeAttribute('disabled');
@@ -572,12 +567,10 @@
                 blocoResultado.classList.add('hidden');
             }
         });
-
         function carregarOuExibirPalpite(banca) {
             const hoje = obterDataAtualFormatada();
             const chaveStorage = `palpite_${banca.replace(/\s+/g, '_').toLowerCase()}`;
             const palpiteArmazenado = localStorage.getItem(chaveStorage);
-
             if (palpiteArmazenado) {
                 const dados = JSON.parse(palpiteArmazenado);
                 if (dados.data === hoje) {
@@ -589,7 +582,6 @@
             }
             blocoResultado.classList.add('hidden');
         }
-
         function mostrarPalpiteNaTela(banca, dados) {
             document.getElementById('tituloResultadoBanca').innerText = `Palpites para ${banca}`;
             document.getElementById('resMilhar').innerText = dados.milhar;
@@ -599,20 +591,17 @@
             document.getElementById('resPuxadaTexto').innerText = dados.puxada;
             blocoResultado.classList.remove('hidden');
         }
-
         btnGerar.addEventListener('click', function() {
             const banca = bancaSelect.value;
             if (!banca) {
                 bancaError.classList.remove('hidden');
                 return;
             }
-
             const hoje = obterDataAtualFormatada();
             const chaveStorage = `palpite_${banca.replace(/\s+/g, '_').toLowerCase()}`;
-            
+           
             const novosDados = gerarDadosPalpite();
-            novosDados.data = hoje; 
-
+            novosDados.data = hoje;
             localStorage.setItem(chaveStorage, JSON.stringify(novosDados));
             mostrarPalpiteNaTela(banca, novosDados);
         });
