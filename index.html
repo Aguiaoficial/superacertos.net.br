@@ -335,6 +335,33 @@
                 padding: 6px 12px;
             }
         }
+        footer a.resultados-link {
+            flex: 1;
+            min-width: 0;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 4px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: #92400e;
+            background: #fef3c7;
+            text-align: center;
+            text-decoration: none;
+            touch-action: manipulation;
+        }
+        footer a.resultados-link:hover,
+        footer a.resultados-link:focus-visible {
+            background: #fde68a;
+            color: #78350f;
+        }
+        footer a.resultados-link:focus-visible {
+            outline: 2px solid #b45309;
+            outline-offset: 1px;
+        }
     </style>
 </head>
 <body>
@@ -450,6 +477,7 @@
     <footer>
         <button id="btn-jogar" class="active-tab" onclick="mudarAba('jogar')">Jogar</button>
         <button id="btn-palpites" onclick="mudarAba('palpites')">Palpites</button>
+        <a class="resultados-link" href="https://superacertos.net.br/resultados/" aria-label="Resultados das loterias">Resultados</a>
         <button id="btn-sobre" onclick="mudarAba('sobre')">Sobre</button>
     </footer>
     <script>
