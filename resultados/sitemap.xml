@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://superacertos.net.br/resultados/</loc><lastmod>2026-12-31T23:25:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/rio/</loc><lastmod>2026-12-31T18:50:37-03:00</lastmod></url>
+  <url><loc>https://superacertos.net.br/resultados/</loc></url>
+  <url><loc>https://superacertos.net.br/resultados/rio/</loc></url>
+  <url><loc>https://superacertos.net.br/resultados/rio/2026-12-31/</loc><lastmod>2026-12-31T18:50:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-30/</loc><lastmod>2026-12-30T21:40:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-29/</loc><lastmod>2026-12-29T21:40:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-28/</loc><lastmod>2026-12-28T21:40:38-03:00</lastmod></url>
@@ -40,13 +41,13 @@
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-26/14-20/</loc><lastmod>2026-12-26T14:30:39-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-26/11-20/</loc><lastmod>2026-12-26T11:30:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/rio/2026-12-26/09-20/</loc><lastmod>2026-12-26T09:35:40-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/</loc><lastmod>2026-12-31T23:25:38-03:00</lastmod></url>
+  <url><loc>https://superacertos.net.br/resultados/look-go/</loc></url>
+  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-31/</loc><lastmod>2026-12-31T23:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-30/</loc><lastmod>2026-12-30T23:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-29/</loc><lastmod>2026-12-29T23:25:39-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-28/</loc><lastmod>2026-12-28T23:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-27/</loc><lastmod>2026-12-27T23:25:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-26/</loc><lastmod>2026-12-26T23:25:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/</loc><lastmod>2026-12-25T23:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-31/23-20/</loc><lastmod>2026-12-31T23:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-31/21-20/</loc><lastmod>2026-12-31T21:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-31/18-20/</loc><lastmod>2026-12-31T18:25:48-03:00</lastmod></url>
@@ -95,21 +96,13 @@
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-26/11-20/</loc><lastmod>2026-12-26T11:25:40-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-26/09-20/</loc><lastmod>2026-12-26T09:25:43-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-26/07-20/</loc><lastmod>2026-12-26T07:25:39-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/23-20/</loc><lastmod>2026-12-25T23:25:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/21-20/</loc><lastmod>2026-12-25T21:25:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/18-20/</loc><lastmod>2026-12-25T18:25:39-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/16-20/</loc><lastmod>2026-12-25T16:25:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/14-20/</loc><lastmod>2026-12-25T14:25:41-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/11-20/</loc><lastmod>2026-12-25T11:25:45-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/09-20/</loc><lastmod>2026-12-25T09:25:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/look-go/2026-12-25/07-20/</loc><lastmod>2026-12-25T07:25:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/bahia/</loc><lastmod>2026-12-31T21:35:37-03:00</lastmod></url>
+  <url><loc>https://superacertos.net.br/resultados/bahia/</loc></url>
+  <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-31/</loc><lastmod>2026-12-31T21:35:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-30/</loc><lastmod>2026-12-30T21:25:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-29/</loc><lastmod>2026-12-29T21:25:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-28/</loc><lastmod>2026-12-28T21:30:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-27/</loc><lastmod>2026-12-27T15:25:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-26/</loc><lastmod>2026-12-26T21:25:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-25/</loc><lastmod>2026-12-25T15:30:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-31/21-20/</loc><lastmod>2026-12-31T21:35:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-31/19-20/</loc><lastmod>2026-12-31T19:25:39-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-31/15-20/</loc><lastmod>2026-12-31T15:30:39-03:00</lastmod></url>
@@ -138,16 +131,13 @@
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-26/15-20/</loc><lastmod>2026-12-26T15:25:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-26/12-20/</loc><lastmod>2026-12-26T12:35:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-26/10-20/</loc><lastmod>2026-12-26T10:35:39-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-25/15-20/</loc><lastmod>2026-12-25T15:30:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-25/12-20/</loc><lastmod>2026-12-25T12:30:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/bahia/2026-12-25/10-20/</loc><lastmod>2026-12-25T10:30:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/</loc><lastmod>2026-12-31T22:35:38-03:00</lastmod></url>
+  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/</loc></url>
+  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-31/</loc><lastmod>2026-12-31T22:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-30/</loc><lastmod>2026-12-30T22:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-29/</loc><lastmod>2026-12-29T22:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-28/</loc><lastmod>2026-12-28T22:35:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-27/</loc><lastmod>2026-12-27T22:30:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-26/</loc><lastmod>2026-12-26T22:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/</loc><lastmod>2026-12-25T22:35:37-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-31/22-00/</loc><lastmod>2026-12-31T22:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-31/20-00/</loc><lastmod>2026-12-31T20:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-31/18-00/</loc><lastmod>2026-12-31T18:35:37-03:00</lastmod></url>
@@ -208,14 +198,4 @@
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-26/07-00/</loc><lastmod>2026-12-26T07:35:39-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-26/05-00/</loc><lastmod>2026-12-26T05:35:38-03:00</lastmod></url>
   <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-26/01-00/</loc><lastmod>2026-12-26T01:35:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/22-00/</loc><lastmod>2026-12-25T22:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/20-00/</loc><lastmod>2026-12-25T20:35:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/18-00/</loc><lastmod>2026-12-25T18:35:38-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/15-00/</loc><lastmod>2026-12-25T15:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/13-00/</loc><lastmod>2026-12-25T13:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/11-00/</loc><lastmod>2026-12-25T11:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/09-00/</loc><lastmod>2026-12-25T09:35:40-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/07-00/</loc><lastmod>2026-12-25T07:35:37-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/05-00/</loc><lastmod>2026-12-25T05:35:41-03:00</lastmod></url>
-  <url><loc>https://superacertos.net.br/resultados/lotto-trivo/2026-12-25/01-00/</loc><lastmod>2026-12-25T01:35:38-03:00</lastmod></url>
 </urlset>
